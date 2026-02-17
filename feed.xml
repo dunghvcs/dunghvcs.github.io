@@ -3,7 +3,7 @@
     <title>dunghv.github.io</title>
     <link href="https://dunghvcs.github.io/feed.xml" rel="self" />
     <link href="https://dunghvcs.github.io" />
-    <updated>2026-02-14T11:20:24+07:00</updated>
+    <updated>2026-02-17T10:28:10+07:00</updated>
     <author>
         <name>Van-Dung Hoang</name>
     </author>
@@ -293,16 +293,19 @@
         </author>
         <link href="https://dunghvcs.github.io/aciids2023.html"/>
         <id>https://dunghvcs.github.io/aciids2023.html</id>
+        <media:content url="https://dunghvcs.github.io/media/posts/13/Detai_CS2018_1.png" medium="image" />
             <category term="Conference Events"/>
 
         <updated>2026-02-14T09:52:08+07:00</updated>
             <summary type="html">
                 <![CDATA[
+                        <img src="https://dunghvcs.github.io/media/posts/13/Detai_CS2018_1.png" alt="" />
                     ACIIDS 2023 is an international scientific conference for research in the field of intelligent information and database systems, held from 24 to 26 of July 2023 in Phuket, Thailand. The conference aims to provide an internationally respected forum for scientific research in intelligent information and database systems technologies and applications.
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
+                    <p><img src="https://dunghvcs.github.io/media/posts/13/Detai_CS2018_1.png" class="type:primaryImage" alt="" /></p>
                 <p>ACIIDS 2023 is an international scientific conference for research in the field of intelligent information and database systems, held from 24 to 26 of July 2023 in Phuket, Thailand.</p>
 <p>The conference aims to provide an internationally respected forum for scientific research in intelligent information and database systems technologies and applications. ACIIDS conference is ranked category B in the prestigious <a href="http://portal.core.edu.au/conf-ranks/2188/">CORE ranking</a>.</p>
 <p>The conference is hosted by King Mongkut’s Institute of Technology Ladkrabang, Thailand, and jointly organized by Wrocław University of Science and Technology, Poland, in cooperation with IEEE SMC Technical Committee on Computational Collective Intelligence, European Research Center for Information Systems (ERCIS), University of Newcastle (Australia), Yeungnam University (Korea), International University - Vietnam National University HCMC (Vietnam), Leiden University (The Netherlands), Universiti Teknologi Malaysia (Malaysia), Ton Duc Thang University (Vietnam), BINUS University (Indonesia), and Vietnam National University, Hanoi (Vietnam).</p>
@@ -322,16 +325,19 @@
         </author>
         <link href="https://dunghvcs.github.io/icsse-2023.html"/>
         <id>https://dunghvcs.github.io/icsse-2023.html</id>
+        <media:content url="https://dunghvcs.github.io/media/posts/12/ICSSE2023_1-2.JPG" medium="image" />
             <category term="Conference Events"/>
 
         <updated>2026-02-14T09:49:20+07:00</updated>
             <summary type="html">
                 <![CDATA[
+                        <img src="https://dunghvcs.github.io/media/posts/12/ICSSE2023_1-2.JPG" alt="" />
                     ICSSE 2023: The Annual International Conference on System Science and Engineering, well known as ICSSE, is a reputational conference on System Science and Engineering area. ICSSE 2023, hosted by Ho Chi Minh City University of Technology and Education (Vietnam), Taiwan Association of System Science and Engineering (TASSE), National Taiwan Ocean University&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
+                    <p><img src="https://dunghvcs.github.io/media/posts/12/ICSSE2023_1-2.JPG" class="type:primaryImage" alt="" /></p>
                 <p class="zfr3Q CDt4Ke " dir="ltr"><span class="C9DxTc "><span style="color: #e03e2d;"><strong><span style="color: #2dc26b;">ICSSE 2023:</span> </strong></span></span>The Annual International Conference on System Science and Engineering, well known as ICSSE, is a reputational conference on System Science and Engineering area.  ICSSE 2023, hosted by Ho Chi Minh City University of Technology and Education (Vietnam), Taiwan Association of System Science and Engineering (TASSE), National Taiwan Ocean University (Taiwan) and Rajamangala University of Technology Lanna (Thailand), will take place in Ho Chi Minh City, Vietnam during July 27-28, 2023.  The scholars, experts, engineers, and practitioners from all over the world are warmly invited to present the latest enhancements and innovations in the field of system science and engineering, as well as to facilitate interactions between scholars and practitioners. ICSSE 2023 will feature plenary speeches in emerging technology topics given by world renowned scholars. The conference welcomes all submissions of original research papers in all aspects of System Science and Engineering as listed below. The papers will go through a thorough and strict peer-review process in IEEE standards.</p>
 <p dir="ltr">System Science and Engineering is a research area that covers a wide spectrum of modern technologies. A system includes a collection of entities and their interrelationships to jointly form a whole greater than the sum of the entities. It also involves human, organizations, cultures, activities and interrelationships. Nowadays, systems composed of autonomous subsystems are more and more widely used and show the great advantages of expanded data density, connectivity, and ubiquitous computational resources with higher interdependence and interaction complexity. This has in turn made the job of planning, developing and deploying complex systems even more difficult and intelligent.</p>
 <p class="zfr3Q CDt4Ke " dir="ltr"><span class="C9DxTc ">CVISLab member presents a contribution on "</span><span class="C9DxTc ">Fusion of ViT Technique and Image Filtering in Deep Learning for Plant Pests and Diseases Recognition</span><span class="C9DxTc ">".</span></p>
